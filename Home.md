@@ -8,7 +8,7 @@ includes several very useful MSBuild scripts.
 
 ## How You Can Help
 
-* [Install and use the extensions (see below)](https://github.com/DNNCommunity/DNN.Media/wiki/Install-and-Use-the-Extensions)
+* [Install and use the extension (see below)](https://github.com/DNNCommunity/DNN.Media/wiki/Install-and-Use-the-Extension)
 * [Create Issues (ideas OR bugs)](https://github.com/DNNCommunity/DNN.Media/wiki/Create-Issues-or-Ideas)
 * [Write documentation](https://github.com/DNNCommunity/DNN.Media/wiki/Write-Documentation)
 * [Test Releases](https://github.com/DNNCommunity/DNN.Media/wiki/Test-Releases)
