@@ -4,4 +4,4 @@ There aren't any built-in tests yet. In general, feel free to follow the guideli
 2. Test all of the available features
 3. [Create an issue for any issues you find](https://github.com/DNNCommunity/DNN.Media/wiki/Create-Issues-or-Ideas)
 
-TO DO:  Add test cases.
+TO DO:  Add test cases here.
