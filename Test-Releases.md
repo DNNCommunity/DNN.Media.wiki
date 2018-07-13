@@ -8,7 +8,7 @@ There aren't any built-in tests yet. In general, feel free to follow the guideli
 
 The following tests should be performed prior to considering this module to be ready for release.
 
-TO DO:  Add more test cases here.
+### Installation/Upgrade
 
 - Module passes all checks in [EVS](http://evs.dnnsoftware.com)
 - Install module cleanly on traditional instance of minimum supported version of DNN
@@ -18,3 +18,7 @@ TO DO:  Add more test cases here.
 - Module can be added to the page without server- and client-side error messages
 - Uninstalling the module removes all module files and database schema without error
 - There are no exceptions logged after install, upgrade, and add to page
+
+### General Usage
+
+- Able to select a file from the file system to display, such as an image.
