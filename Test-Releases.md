@@ -22,3 +22,5 @@ The following tests should be performed prior to considering this module to be r
 ### General Usage
 
 - Able to select a file from the file system to display, such as an image.
+- Choose embed and paste in the embed code from any website.
+- Choose website URL and add a YouTube page URL (not embed code), then see it displayed on the next page load.  Repeat for Vimeo, Flickr, and Hulu.
