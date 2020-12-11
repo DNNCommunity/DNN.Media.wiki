@@ -1,3 +1,3 @@
-Here is a video tutorial explaining how to use this module:
+# Documentation has moved  
 
-https://www.youtube.com/watch?v=UhWWRZNQwuQ&t=1510s
+Please visit:  [https://dnncommunity.github.io/DNN.Media/installation.html](https://dnncommunity.github.io/DNN.Media/installation.html)
